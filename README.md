@@ -26,7 +26,7 @@ This project analyzes 5,000 patient records to understand which clinical and dem
 
 ### 1. About one in four patients has CKD
 * **Finding:** 26.3% of patients have CKD and 73.7% do not.
-* **Chart:** ![CKD status pie chart](visuals/ckd_status_pie.png)
+* **Chart:** ![CKD status](CKD%20visuals/CKD%20status%20pie%20chart.png)
 * **Business Impact:** This sets the baseline for the clinic. Any risk group above 26.3% deserves closer screening.
 
 ### 2. Having both diabetes and hypertension carries the highest CKD rate
@@ -39,12 +39,12 @@ This project analyzes 5,000 patient records to understand which clinical and dem
 | None | 2,189 | 551 | 25.2% |
 | Diabetes only | 920 | 228 | 24.8% |
 
-* **Chart:** ![CKD by risk factor](visuals/risk_factor_chart.png)
+* **Chart:** ![CKD by risk factor](CKD%20visuals/CKD%20by%20risk%20factor.png)
 * **Business Impact:** Comorbid patients should be prioritized for regular kidney screening. Percentages were used instead of raw counts because group sizes differ a lot (550 vs. 2,189), and counts would be misleading.
 
 ### 3. CKD rates across age brackets are fairly even
 * **Finding:** CKD rates sit at roughly 24–28% across all four age brackets. [Confirm exact figures from your pivot table]
-* **Chart:** ![CKD by age bracket](visuals/age_bracket_chart.png)
+* **Chart:** ![CKD across age brackets](CKD%20visuals/CKD%20across%20age%20brackets.png)
 * **Business Impact:** Age alone is not a strong separator in this dataset, so screening should not focus only on older patients.
 
 ### 4. Medication and proteinuria
